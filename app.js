@@ -53,7 +53,7 @@ async function esfera(i){ if(ocupado) return; ocupado=true; vistas.add(i); Escen
 async function estrella(){ if(ocupado) return; ocupado=true; E.foco=-1; decir(); E.estrella=1; E.luna=1; $('brillo').classList.add('on'); acorde([0,4,7,11,12,16,19,24],.12);
   await espera(calma?600:2100); navigator.vibrate?.([20,60,60]); $('velo').style.opacity=0; Escena.ir('nombre',3.4); await espera(1500); $('brillo').classList.remove('on');
   await espera(calma?1800:4700); $('velo').style.opacity=1; E.estrella=0; Escena.ir('corazon',3); acorde([5,9,12,17],.1);
-  await decir(el('h1','Para que te acuerdes de mí.'),el('p',D.carta),el('p',hoy(),'hoy'),D.de&&el('p',D.de),boton('Verlo otra vez',otra)); ocupado=false; }
+  await decir(el('h1','Para que te acuerdes de mí.'),el('p',D.carta),el('p',hoy(),'hoy'),D.de&&el('p',D.de,'firma'),boton('Verlo otra vez',otra)); ocupado=false; }
 async function otra(){ if(ocupado) return; ocupado=true; vistas.clear(); E.luz.fill(0); Escena.ir('arbol',3); E.luna=0; await decir(); await espera(calma?300:2200); await inicioArbol(); ocupado=false; }
 
 // ---------- la luna escondida ----------

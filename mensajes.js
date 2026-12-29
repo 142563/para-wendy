@@ -1,7 +1,7 @@
 // Todo lo que se lee en la página se cambia aquí.
 const REGALO = {
   para: "Wendy",
-  de: "",     // tu firma. Vacío = no aparece firma
+  de: "Julio",
 
   // Cada esfera: una línea de código y lo que significa
   esferas: [
